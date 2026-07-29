@@ -1,0 +1,4 @@
+interface:
+  display_name: "SealCam Workbench"
+  short_description: "Safe operation of the SealCam test bench"
+  default_prompt: "Use $sealcam-workbench to inspect or operate the SealCam bench safely."

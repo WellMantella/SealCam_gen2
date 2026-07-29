@@ -1,0 +1,31 @@
+{
+    "camera_settings": {
+        "exposure us": 1500,
+        "colour_gains": [1.5, 1.1, 1.8],
+        "contrast": 1.0
+    },
+    "obj_detection": {
+        "detection_mode": "grayscale",
+        "h_range": [84,127],
+        "s_range": [126,255],
+        "v_range": [73,255],
+        "detection_threshold": 80,
+        "center_offsets": [-100, 75],
+        "roi_radius": 480,
+        "k_size": 3,
+        "bottle_sizes": [300, 230, 20],
+        "bottle_padding": 20
+    },
+    "def_detection": {
+        "underpress_zones_sizes": [300, 265],
+        "string_zones_sizes": [295, 265],
+        "overpress_zones_sizes": [265, 255],
+        "dirt_zones_sizes": [290, 270],
+        "underpress_min_defect_area": 200,
+        "string_min_defect_area": 1000,
+        "overpress_min_defect_area": 6500,
+        "dirt_min_defect_area": 300,
+        "thresholds": [75, 140, 85, 100]
+    }
+
+}

@@ -1,0 +1,28 @@
+# Python virtual environments
+**/.venv/
+**/venv/
+
+# Python caches and build metadata
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Derived analysis artifacts
+pc_analysis/output/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
